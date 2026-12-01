@@ -18,6 +18,7 @@ import latestBlogImage from "../assets/Blogs/B1-1.webp";
 import RightMerchantExporterBlogImage from "../assets/Blogs/B14-1.webp";
 import IndianHandicraftExporterBlogImage from "../assets/Blogs/B15-1.webp";
 import SourcingAgentIndiaBlogImage from "../assets/Blogs/B16-1.webp";
+import DehydratedPowderSupplierBlogImage from "../assets/Blogs/B17-1.webp";
 import handicraftsExporterBlogImage from "../assets/Blogs/B2-1.webp";
 import decorativeItemsExporterBlogImage from "../assets/Blogs/B3-1.webp";
 import metalWallDecorBlogImage from "../assets/Blogs/B4-1.webp";
@@ -152,6 +153,13 @@ const Blog = () => {
         "Looking for a reliable sourcing agent in India? Discover how AHPL Exports helps global buyers connect with Indian suppliers and source quality products.",
       image: SourcingAgentIndiaBlogImage,
       to: "/blog/sourcing-agent-in-india-2027",
+    },
+    {
+      title: "India Dehydrated Powder Supplier—Supplying High-Quality Goods",
+      description:
+        "AHPL Exports is an India-dehydrated powder supplier providing high-quality goods, including dehydrated onion, garlic, beetroot and purple beetroot powders for global buyers.",
+      image: DehydratedPowderSupplierBlogImage,
+      to: "/blog/dehydrated-powder-supplier",
     },
   ];
   return (
