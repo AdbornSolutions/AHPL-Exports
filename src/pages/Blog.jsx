@@ -19,6 +19,7 @@ import RightMerchantExporterBlogImage from "../assets/Blogs/B14-1.webp";
 import IndianHandicraftExporterBlogImage from "../assets/Blogs/B15-1.webp";
 import SourcingAgentIndiaBlogImage from "../assets/Blogs/B16-1.webp";
 import DehydratedPowderSupplierBlogImage from "../assets/Blogs/B17-1.webp";
+import CopperHandicraftsExporterBlogImage from "../assets/Blogs/B18-1.webp";
 import handicraftsExporterBlogImage from "../assets/Blogs/B2-1.webp";
 import decorativeItemsExporterBlogImage from "../assets/Blogs/B3-1.webp";
 import metalWallDecorBlogImage from "../assets/Blogs/B4-1.webp";
@@ -160,6 +161,14 @@ const Blog = () => {
         "AHPL Exports is an India-dehydrated powder supplier providing high-quality goods, including dehydrated onion, garlic, beetroot and purple beetroot powders for global buyers.",
       image: DehydratedPowderSupplierBlogImage,
       to: "/blog/dehydrated-powder-supplier",
+    },
+    {
+      title:
+        "Copper Handicrafts Exporter from India: Sourcing Handmade Copper Products for Global Buyers in 2027",
+      description:
+        "Looking for a Copper Handicrafts Exporter from India? Explore Indian craftsmanship, product sourcing, quality considerations and export opportunities with AHPL Exports.",
+      image: CopperHandicraftsExporterBlogImage,
+      to: "/blog/copper-handicrafts-exporter-from-india",
     },
   ];
   return (

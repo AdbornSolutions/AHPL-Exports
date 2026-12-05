@@ -43,6 +43,7 @@ import PoyresinDecor from "./pages/products/PoyresinDecor";
 import ProductDetail from "./pages/products/ProductDetail";
 import WoodenDecore from "./pages/products/WoodenDecore";
 
+import CopperHandicraftsExporterBlog from "./Components/Blogs/CopperHandicraftsExporterBlog";
 import Saffron from "./pages/Saffron";
 import SpaceProducts from "./pages/SpaceProducts";
 import TermsAndConditions from "./pages/TermsAndConditions";
@@ -214,11 +215,14 @@ const App = () => (
         element={<PolyresinDecorSupplierBlog />}
       />
 
-      {/* NEW BLOG - DEHYDRATED POWDER SUPPLIER */}
-
       <Route
         path="/blog/dehydrated-powder-supplier"
         element={<DehydratedPowderSupplierBlog />}
+      />
+
+      <Route
+        path="/blog/copper-handicrafts-exporter-from-india"
+        element={<CopperHandicraftsExporterBlog />}
       />
 
       {/* =========================
@@ -262,6 +266,13 @@ const App = () => (
             to="/blog/how-to-choose-the-right-merchant-exporter-from-india"
             replace
           />
+        }
+      />
+
+      <Route
+        path="/copper-handicrafts-exporter-from-india"
+        element={
+          <Navigate to="/blog/copper-handicrafts-exporter-from-india" replace />
         }
       />
 
